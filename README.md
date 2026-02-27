@@ -153,7 +153,7 @@ Fastn gives you real-time visibility into all your integrations and platform act
 
 Jump into **Your First Automation** to start building with Fastn.
 
-{% content-ref url="customer-facing-integrations/about-fastn/your-first-automation.md" %}
-[your-first-automation.md](customer-facing-integrations/about-fastn/your-first-automation.md)
+{% content-ref url="getting-started/your-first-automation.md" %}
+[your-first-automation.md](getting-started/your-first-automation.md)
 {% endcontent-ref %}
 
